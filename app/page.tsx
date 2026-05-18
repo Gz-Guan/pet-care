@@ -258,11 +258,11 @@ export default function Home() {
                     <option value="spa">药浴护理</option>
                   </select>
                 </label>
-                <label>
+                <label className="span-2">
                   预约日期
                   <input type="date" name="date" required />
                 </label>
-                <label>
+                <label className="span-2">
                   期望到店时间
                   <input
                     type="time"
