@@ -263,14 +263,16 @@ export default function Home() {
                   <input type="date" name="date" required />
                 </label>
                 <label>
-                  到店时段
-                  <select name="time" defaultValue="10:00 - 12:00">
-                    <option>10:00 - 12:00</option>
-                    <option>12:00 - 14:00</option>
-                    <option>14:00 - 16:00</option>
-                    <option>16:00 - 18:00</option>
-                    <option>18:00 - 20:00</option>
-                  </select>
+                  期望到店时间
+                  <input
+                    type="time"
+                    name="arrivalTime"
+                    min="10:00"
+                    max="20:00"
+                    step="1800"
+                    defaultValue="10:00"
+                    required
+                  />
                 </label>
                 <label className="span-2">
                   备注
